@@ -2,7 +2,7 @@
  *  Rebuild: npx -y tailwindcss@3.4.17 -c tailwind.config.js -i tailwind-input.css -o tailwind.css --minify
  */
 module.exports = {
-  content: ['./index.html', './servicos.html', './como-trabalhamos.html', './contato.html'],
+  content: ['./index.html', './servicos.html', './como-trabalhamos.html', './contato.html', './criacao-de-sites-cachoeiro-de-itapemirim.html'],
   safelist: ['hidden', 'open', 'visible', 'scrolled', 'drawn'],
   theme: {
     extend: {
